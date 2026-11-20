@@ -14,15 +14,15 @@ const jsonLd = {
       "@id": "https://thebareunmedb.co.kr/#clinic",
       "name": "더바른성모내과의원",
       "alternateName": ["더바른성모내과", "검단신도시 더바른성모내과", "아라동 더바른성모내과"],
-      "description": "인천광역시 서구 검단신도시(아라동) 소재 소화기내과 전문의 2인 진료(여성 전문의 상주) 내과 의원. 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, Pinkview 디지털 유방촬영기를 통한 국가건강검진, 5대 암검진, 만성질환(고혈압·당뇨·고지혈증) 정밀 진료.",
+      "description": "인천광역시 검단구 검단신도시(아라동) 소재 소화기내과 전문의 2인 진료(여성 전문의 상주) 내과 의원. 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, Pinkview 디지털 유방촬영기를 통한 국가건강검진, 5대 암검진, 만성질환(고혈압·당뇨·고지혈증) 정밀 진료.",
       "image": "https://thebareunmedb.co.kr/logo.png",
       "url": "https://thebareunmedb.co.kr",
       "telephone": "+82-32-568-8275",
       "priceRange": "KRW",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "인천광역시 서구 이음3로 149 위너스 프라자 5층",
-        "addressLocality": "서구",
+        "streetAddress": "인천광역시 검단구 이음3로 149 위너스 프라자 5층",
+        "addressLocality": "검단구",
         "addressRegion": "인천광역시",
         "postalCode": "22724",
         "addressCountry": "KR"
@@ -33,7 +33,7 @@ const jsonLd = {
         "longitude": 126.7155
       },
       "areaServed": [
-        { "@type": "Place", "name": "인천광역시 서구" },
+        { "@type": "Place", "name": "인천광역시 검단구" },
         { "@type": "Place", "name": "검단신도시" },
         { "@type": "Place", "name": "아라동" },
         { "@type": "Place", "name": "원당동" },
@@ -124,16 +124,17 @@ const notoSansKR = Noto_Sans_KR({
 export const metadata: Metadata = {
   metadataBase: new URL('https://thebareunmedb.co.kr'),
   title: {
-    default: "더바른성모내과의원 | 인천 서구 검단신도시 아라동 소화기내과 전문의 진료",
+    default: "더바른성모내과의원 | 인천 검단구 검단신도시 아라동 소화기내과 전문의 진료",
     template: "%s | 더바른성모내과의원"
   },
-  description: "인천 서구 검단신도시 아라동 더바른성모내과의원(이음3로 149 위너스프라자 5층). 소화기내과 전문의 2인(여의사 상주) 진료, 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, 국가건강검진·5대암검진, 고혈압·당뇨·고지혈증 만성질환 클리닉.",
+  description: "인천 검단구 검단신도시 아라동 더바른성모내과의원(이음3로 149 위너스프라자 5층). 소화기내과 전문의 2인(여의사 상주) 진료, 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, 국가건강검진·5대암검진, 고혈압·당뇨·고지혈증 만성질환 클리닉.",
   keywords: [
     "더바른성모내과",
     "더바른성모내과의원",
+    "검단구내과",
+    "인천검단구내과",
     "검단신도시내과",
     "아라동내과",
-    "인천서구내과",
     "검단신도시 아라동 내과",
     "검단내시경",
     "아라동위내시경",

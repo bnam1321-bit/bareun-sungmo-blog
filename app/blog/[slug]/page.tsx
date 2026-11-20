@@ -52,13 +52,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             ...(post.tags || []),
             CLINIC_NAME,
             '더바른성모내과의원',
-            '인천서구내과',
+            '인천검단구내과',
+            '검단구내과',
             '검단신도시내과',
             '아라동내과',
-            '인천 서구 내과',
-            '인천서구건강검진',
-            '인천서구위내시경',
-            '인천서구대장내시경',
+            '인천 검단구 내과',
+            '인천검단구건강검진',
+            '인천검단구위내시경',
+            '인천검단구대장내시경',
             '소화기내과전문의'
         ],
         authors: [{ name: `${CLINIC_NAME} 소화기내과 전문의 의료진`, url: SITE_URL }],
@@ -129,8 +130,8 @@ export default async function BlogPostPage({ params }: Props) {
                 telephone: '+82-32-568-8275',
                 address: {
                     '@type': 'PostalAddress',
-                    streetAddress: '인천광역시 서구 이음3로 149 위너스 프라자 5층',
-                    addressLocality: '서구',
+                    streetAddress: '인천광역시 검단구 이음3로 149 위너스 프라자 5층',
+                    addressLocality: '검단구',
                     addressRegion: '인천광역시',
                     postalCode: '22724',
                     addressCountry: 'KR',
@@ -212,7 +213,7 @@ export default async function BlogPostPage({ params }: Props) {
                         블로그 목록으로
                     </Link>
                     <span className="text-xs text-stone-400">
-                        인천 서구 검단신도시 아라동 · 더바른성모내과의원 의학칼럼
+                        인천 검단구 검단신도시 아라동 · 더바른성모내과의원 의학칼럼
                     </span>
                 </div>
             </nav>
@@ -311,17 +312,17 @@ export default async function BlogPostPage({ params }: Props) {
                             🏥
                         </div>
                         <div>
-                            <h2 className="text-xl font-bold text-gray-900 mb-1">더바른성모내과의원 (인천 서구 검단신도시 아라동)</h2>
+                            <h2 className="text-xl font-bold text-gray-900 mb-1">더바른성모내과의원 (인천 검단구 검단신도시 아라동)</h2>
                             <p className="text-gray-600 text-sm">소화기내과 전문의 2인 진료 · 여성 전문의 상주</p>
                         </div>
                     </div>
                     <p className="text-gray-700 leading-relaxed mb-6 text-sm sm:text-base">
-                        더바른성모내과의원은 인천광역시 서구 검단신도시(아라동)에서 위·대장내시경(올림푸스 CV-290), 정밀 초음파(삼성 메디슨 V7), 유방검진(Pinkview-BT/UPS), 국가건강검진·5대암검진 및 고혈압·당뇨·고지혈증 등 만성질환을 체계적으로 진료합니다.
+                        더바른성모내과의원은 인천광역시 검단구 검단신도시(아라동)에서 위·대장내시경(올림푸스 CV-290), 정밀 초음파(삼성 메디슨 V7), 유방검진(Pinkview-BT/UPS), 국가건강검진·5대암검진 및 고혈압·당뇨·고지혈증 등 만성질환을 체계적으로 진료합니다.
                     </p>
                     <dl className="grid sm:grid-cols-2 gap-4 text-sm mb-6 bg-white p-5 rounded-2xl border border-stone-100">
                         <div>
                             <dt className="font-bold text-stone-900 mb-1">📍 오시는 길 (주소)</dt>
-                            <dd className="text-gray-700">인천광역시 서구 이음3로 149 위너스 프라자 5층</dd>
+                            <dd className="text-gray-700">인천광역시 검단구 이음3로 149 위너스 프라자 5층</dd>
                         </div>
                         <div>
                             <dt className="font-bold text-stone-900 mb-1">📞 대표 전화</dt>

@@ -19,7 +19,7 @@ export default function Footer() {
                         <div className="space-y-3 text-sm text-stone-600">
                             <div className="flex items-start">
                                 <span className="font-bold w-16 shrink-0 text-stone-700">주소</span>
-                                <span>인천광역시 서구 이음3로 149 위너스 프라자 5층</span>
+                                <span>인천광역시 검단구 이음3로 149 위너스 프라자 5층</span>
                             </div>
                             <div className="flex items-start">
                                 <span className="font-bold w-16 shrink-0 text-stone-700">전화</span>

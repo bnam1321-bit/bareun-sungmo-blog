@@ -3,8 +3,8 @@ import Link from 'next/link';
 import TypographicCover from '@/app/components/TypographicCover';
 
 export const metadata = {
-  title: '더바른성모내과의원 | 인천 서구 검단신도시 아라동 소화기내과 전문의·건강검진·내시경',
-  description: '인천 서구 검단신도시 아라동 더바른성모내과의원. 소화기내과 전문의 2인(여성 전문의 상주) 진료, 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, 국가건강검진·5대암검진, 고혈압·당뇨·고지혈증 만성질환.',
+  title: '더바른성모내과의원 | 인천 검단구 검단신도시 아라동 소화기내과 전문의·건강검진·내시경',
+  description: '인천 검단구 검단신도시 아라동 더바른성모내과의원. 소화기내과 전문의 2인(여성 전문의 상주) 진료, 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, 국가건강검진·5대암검진, 고혈압·당뇨·고지혈증 만성질환.',
 };
 
 export default function Home() {
@@ -57,7 +57,7 @@ export default function Home() {
                 <span>🏥</span> 국가건강검진·5대암검진 & 만성질환
               </h2>
               <p className="text-sm text-stone-600 leading-relaxed">
-                인천 서구 검단신도시(아라동 이음3로 149 위너스프라자 5층)에서 공단 국가검진, 5대 암검진, 채용검진 및 고혈압·당뇨·고지혈증·지방간 맞춤 진료를 제공합니다.
+                인천 검단구 검단신도시(아라동 이음3로 149 위너스프라자 5층)에서 공단 국가검진, 5대 암검진, 채용검진 및 고혈압·당뇨·고지혈증·지방간 맞춤 진료를 제공합니다.
               </p>
             </div>
           </div>

@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: '진료 안내 및 보유 장비 | 더바른성모내과의원 (검단신도시 아라동)',
-    description: '인천 서구 검단신도시 아라동 더바른성모내과의원 진료과목(위·대장내시경, 국가건강검진, 5대암검진, 만성질환, 초음파, 여의사 진료) 및 보유 정밀 장비(올림푸스 CV-290, 삼성 메디슨 V7, Pinkview 유방촬영기), 진료시간 안내.',
+    description: '인천 검단구 검단신도시 아라동 더바른성모내과의원 진료과목(위·대장내시경, 국가건강검진, 5대암검진, 만성질환, 초음파, 여의사 진료) 및 보유 정밀 장비(올림푸스 CV-290, 삼성 메디슨 V7, Pinkview 유방촬영기), 진료시간 안내.',
 };
 
 export default function ServicesPage() {
@@ -14,7 +14,7 @@ export default function ServicesPage() {
                         더바른성모내과의원 진료 안내
                     </h1>
                     <p className="text-lg sm:text-xl text-stone-600 font-medium max-w-3xl mx-auto leading-relaxed">
-                        인천광역시 서구 검단신도시(아라동) 더바른성모내과의원은 소화기내과 전문의 2인(여성 전문의 상주)이 대학병원급 정밀 장비로 정확하고 세심하게 진료합니다.
+                        인천광역시 검단구 검단신도시(아라동) 더바른성모내과의원은 소화기내과 전문의 2인(여성 전문의 상주)이 대학병원급 정밀 장비로 정확하고 세심하게 진료합니다.
                     </p>
                 </div>
 
@@ -108,7 +108,7 @@ export default function ServicesPage() {
                         </div>
                         <div className="flex justify-between py-3">
                             <span className="font-semibold text-stone-700">주소 (소재지)</span>
-                            <span className="text-stone-600 text-right">인천광역시 서구 이음3로 149 위너스 프라자 5층</span>
+                            <span className="text-stone-600 text-right">인천광역시 검단구 이음3로 149 위너스 프라자 5층</span>
                         </div>
                     </div>
 
