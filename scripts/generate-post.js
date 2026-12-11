@@ -215,14 +215,16 @@ ${CLINIC_INFO}
 
             const result = await model.generateContent(fullPrompt);
             const response = await result.response;
-            content = response.text();
+            const rawText = response.text();
+            const cleaned = sanitizeAndValidatePost(rawText);
+            content = cleaned;
             console.log("✨ Gemini 2.5 Flash 작성 성공!");
             console.log(`📄 생성된 글 길이: ${content.length}자`);
             break; // 성공하면 루프 종료
 
         } catch (apiError) {
             lastError = apiError;
-            console.error(`❌ Gemini API 오류 (시도 ${attempt}/${MAX_RETRIES}):`, apiError.message);
+            console.error(`❌ Gemini API 오류/검증 실패 (시도 ${attempt}/${MAX_RETRIES}):`, apiError.message);
 
             if (attempt < MAX_RETRIES) {
                 console.log(`⏳ ${attempt * 2}초 후 재시도...`);
@@ -231,41 +233,20 @@ ${CLINIC_INFO}
         }
     }
 
-    // 모든 재시도 실패 시 Fallback
+    // 모든 재시도 실패 시 깨진 글이 배포되지 않도록 중단
     if (!content) {
-        console.error('📋 모든 재시도 실패. Fallback 콘텐츠 생성...');
-        console.error('📋 마지막 에러:', JSON.stringify(lastError, null, 2));
-
-        // 주제별 맞춤 컨텐츠 생성 (Fallback)
-        const topicContent = generateTopicContent(topic);
-        content = `---
-title: "${topic}"
-date: "${today}"
-description: "${topicContent.description}"
-tags: ${JSON.stringify(topicContent.tags)}
-author: "더바른성모내과"
-coverImage: ""
----
-
-${topicContent.content}
-
----
-
-> 💡 **중요 안내**  
-> 본 정보는 일반적인 건강 가이드이며, 개인의 상태에 따라 다를 수 있습니다.  
-> 정확한 진단과 치료를 위해서는 반드시 전문의와 상담하시기 바랍니다.
-`;
+        console.error('❌ 모든 재시도 실패. 깨진 포스트 발행을 방지하기 위해 작업을 중단합니다.');
+        console.error('📋 마지막 에러:', lastError ? lastError.message : 'Unknown error');
+        process.exit(1);
     }
 
-    // 3. 이미지 설정 (SEO 및 OG 태그용)
-    const stockImages = ['consultation.jpg', 'equipment.jpg', 'wellness.jpg', 'lab.jpg'];
-    const randomStock = stockImages[Math.floor(Math.random() * stockImages.length)];
-    const imagePath = `/images/stock/${randomStock}`;
+    // 3. 이미지 설정 (실제 존재하는 OG/커버 이미지 사용)
+    const imagePath = '/images/clinic-interior.jpg';
 
     console.log(`🖼️ SEO/OG용 커버 이미지 메타데이터 설정: ${imagePath}`);
 
     if (content.includes('coverImage:')) {
-        content = content.replace(/coverImage: ""/, `coverImage: "${imagePath}"`);
+        content = content.replace(/coverImage:\s*"[^"]*"/, `coverImage: "${imagePath}"`);
     }
 
     // 4. 파일 저장
@@ -283,11 +264,13 @@ ${topicContent.content}
         - 출력: 슬러그만 출력 (다른 텍스트 없이)
         `;
         const slugResult = await slugModel.generateContent(slugPrompt);
-        slug = slugResult.response.text().trim().toLowerCase().replace(/[^a-z0-9-]/g, '');
+        slug = slugResult.response.text().trim().toLowerCase().replace(/[^a-z0-9-]/g, '').replace(/^-+|-+$/g, '');
         console.log(`🔗 생성된 Slug: ${slug}`);
     } catch (e) {
         console.error("Slug 생성 실패, 타임스탬프로 대체", e);
-        slug = Math.random().toString(36).substring(7);
+    }
+    if (!slug) {
+        slug = Math.random().toString(36).substring(2, 8);
     }
 
     const filename = `${today}-${slug}.md`;
@@ -297,17 +280,51 @@ ${topicContent.content}
         fs.mkdirSync(postsDirLink, { recursive: true });
     }
 
-    fs.writeFileSync(path.join(postsDirLink, filename), content || "");
+    fs.writeFileSync(path.join(postsDirLink, filename), content);
     console.log(`✅ 글 작성 완료: content/posts/${filename}`);
 }
 
-function generateTopicContent(topic) {
-    const defaultContent = {
-        description: `전문의가 알려주는 ${topic.split(' ')[0]} 건강 가이드입니다.`,
-        tags: ['건강정보', '내과', '진료안내'],
-        content: `## ${topic}\n\n**더바른성모내과**입니다.\n\n(본문 생성 실패로 인한 기본 템플릿입니다.)`
-    };
-    return defaultContent;
+function sanitizeAndValidatePost(rawText) {
+    if (!rawText || typeof rawText !== 'string') {
+        throw new Error('빈 응답이 반환되었습니다.');
+    }
+
+    // 1. 앞뒤 마크다운 코드펜스 제거
+    let text = rawText.trim();
+    text = text.replace(/^```(?:markdown|md|yaml)?\r?\n/, '').replace(/\r?\n```$/, '').trim();
+
+    // 2. 첫 번째 Frontmatter 블록 검증
+    const firstFmMatch = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
+    if (!firstFmMatch) {
+        throw new Error('유효한 YAML Frontmatter로 시작하지 않습니다.');
+    }
+    const fmContent = firstFmMatch[1];
+    if (!fmContent.includes('title:') || !fmContent.includes('date:')) {
+        throw new Error('Frontmatter에 필수 항목(title, date)이 누락되었습니다.');
+    }
+
+    // 3. 본문 내 중복 생성된 두 번째 Frontmatter 이후 내용 절단
+    let body = text.slice(firstFmMatch[0].length);
+    const dupIdx = body.search(/(?:---+\s*(?:```(?:markdown|md)?\s*)?)?---\r?\ntitle:\s*"/);
+    if (dupIdx !== -1) {
+        console.warn('⚠️ AI 응답에서 중복 생성된 두 번째 포스트 영역을 감지하여 자동 제거했습니다.');
+        body = body.slice(0, dupIdx);
+    }
+    body = body.trim();
+
+    // 4. 최소 분량 및 중간 끊김 검증
+    if (body.length < 1500) {
+        throw new Error(`생성된 본문 길이가 너무 짧습니다 (${body.length}자 < 1500자).`);
+    }
+    const h2Count = (body.match(/^## /gm) || []).length;
+    if (h2Count < 3) {
+        throw new Error(`소제목(H2) 개수가 부족합니다 (${h2Count}개).`);
+    }
+    if (!/[.!?다요무)\]-]$/.test(body)) {
+        throw new Error('본문이 문장 중간에서 끊긴 것으로 감지되었습니다.');
+    }
+
+    return `${firstFmMatch[0]}${body}\n`;
 }
 
 generatePost();

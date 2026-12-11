@@ -4,7 +4,7 @@ date: "2026-06-24"
 description: "고혈압 관리의 첫걸음인 올바른 가정혈압 측정법과 그 중요성에 대해 설명합니다. 백의고혈압, 가면고혈압을 구분하고 정확한 혈압 관리 기준을 확인하십시오."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "고혈압", "가정혈압", "만성질환관리"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 진료실에서 재는 혈압, 그것만 믿어도 괜찮을까요?

@@ -4,7 +4,7 @@ date: "2026-04-08"
 description: "인천 검단구 아라동 소화기내과 전문의가 LDL, HDL 콜레스테롤의 역할과 건강한 혈관 관리를 위한 생활 습관 및 검진의 중요성에 대해 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "콜레스테롤", "고지혈증", "LDL", "HDL", "건강검진", "만성질환관리", "초음파", "검단신도시여의사", "아라동여의사내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/consultation.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 혈액 검사 결과지를 받아 들고 걱정하는 분들이 많습니다

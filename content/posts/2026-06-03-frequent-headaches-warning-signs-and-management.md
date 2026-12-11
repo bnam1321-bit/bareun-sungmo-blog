@@ -4,7 +4,7 @@ date: "2026-06-03"
 description: "두통은 흔하지만 때로는 심각한 질환의 신호일 수 있습니다. 소화기 내과 전문의가 두통의 종류, 원인, 그리고 진통제에 의존하지 않는 올바른 관리법에 대해 객관적인 정보를 제공합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "두통 원인", "만성 두통", "고혈압성 두통"]
 author: "더바른성모내과"
-coverImage: "/images/stock/consultation.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 왜 이렇게 머리가 자주 아플까요?

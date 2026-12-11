@@ -11,12 +11,13 @@ const jsonLd = {
   "@graph": [
     {
       "@type": ["MedicalClinic", "Physician", "LocalBusiness"],
-      "@id": "https://thebareunmedb.co.kr/#clinic",
+      "@id": "https://www.thebareunmedb.co.kr/#clinic",
       "name": "더바른성모내과의원",
       "alternateName": ["더바른성모내과", "검단신도시 더바른성모내과", "아라동 더바른성모내과"],
       "description": "인천광역시 검단구 검단신도시(아라동) 소재 소화기내과 전문의 2인 진료(여성 전문의 상주) 내과 의원. 올림푸스 CV-290 위·대장내시경, 삼성 메디슨 V7 초음파, Pinkview 디지털 유방촬영기를 통한 국가건강검진, 5대 암검진, 만성질환(고혈압·당뇨·고지혈증) 정밀 진료.",
-      "image": "https://thebareunmedb.co.kr/logo.png",
-      "url": "https://thebareunmedb.co.kr",
+      "image": "https://www.thebareunmedb.co.kr/images/clinic-interior.jpg",
+      "logo": "https://www.thebareunmedb.co.kr/logo.svg",
+      "url": "https://www.thebareunmedb.co.kr",
       "telephone": "+82-32-568-8275",
       "priceRange": "KRW",
       "address": {
@@ -102,11 +103,11 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://thebareunmedb.co.kr/#website",
-      "url": "https://thebareunmedb.co.kr",
+      "@id": "https://www.thebareunmedb.co.kr/#website",
+      "url": "https://www.thebareunmedb.co.kr",
       "name": "더바른성모내과의원 공식 건강정보 블로그",
       "publisher": {
-        "@id": "https://thebareunmedb.co.kr/#clinic"
+        "@id": "https://www.thebareunmedb.co.kr/#clinic"
       },
       "inLanguage": "ko-KR"
     }
@@ -122,7 +123,7 @@ const notoSansKR = Noto_Sans_KR({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://thebareunmedb.co.kr'),
+  metadataBase: new URL('https://www.thebareunmedb.co.kr'),
   title: {
     default: "더바른성모내과의원 | 인천 검단구 검단신도시 아라동 소화기내과 전문의 진료",
     template: "%s | 더바른성모내과의원"
@@ -144,7 +145,7 @@ export const metadata: Metadata = {
     "소화기내과전문의"
   ],
   alternates: {
-    canonical: "https://thebareunmedb.co.kr",
+    canonical: "https://www.thebareunmedb.co.kr",
     types: {
       "text/plain": [
         { url: "/llms.txt", title: "LLM Summary Context" },

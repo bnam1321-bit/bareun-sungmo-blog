@@ -4,7 +4,7 @@ date: "2026-05-20"
 description: "심한 코골이와 주간 졸림은 수면무호흡증의 대표 증상입니다. 방치 시 심혈관 질환 위험을 높일 수 있어 정확한 진단과 관리가 중요합니다. 원인과 관리법에 대해 알아봅니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "수면무호흡증", "코골이", "만성피로"]
 author: "더바른성모내과"
-coverImage: "/images/stock/consultation.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 피곤한데 잠을 자도 개운하지 않으신가요?

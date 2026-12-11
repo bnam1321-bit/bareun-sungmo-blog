@@ -4,7 +4,7 @@ date: "2026-05-25"
 description: "갑자기 세상이 빙빙 도는 어지럼증, 단순 빈혈이나 피로 때문일까요? 이석증, 뇌 질환 등 다양한 원인과 증상, 대처법에 대해 인천 검단구 검단신도시 내과에서 알려드립니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "어지럼증", "이석증", "빈혈"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## "갑자기 땅이 꺼지는 것 같아요" - 어지럼증의 시작

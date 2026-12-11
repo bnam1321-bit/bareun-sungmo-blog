@@ -4,7 +4,7 @@ date: "2026-05-01"
 description: "겨울철 고혈압 환자분들의 건강 관리는 특히 중요합니다. 혈압 상승의 원인과 합병증 예방을 위한 생활 습관, 그리고 전문적인 관리 방법을 자세히 알려드립니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "고혈압관리", "겨울철건강", "만성질환관리"]
 author: "더바른성모내과"
-coverImage: "/images/stock/wellness.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 겨울철, 혈압이 오르는 것 같아 걱정되시나요?

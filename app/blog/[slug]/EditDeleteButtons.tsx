@@ -71,7 +71,7 @@ export default function EditDeleteButtons({
       } else {
         alert(`삭제 실패: ${data.error || '알 수 없는 오류가 발생했습니다.'} ${data.details ? `(${data.details})` : ''}`);
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error(err);
       alert('삭제 도중 통신 에러가 발생했습니다.');
     } finally {
@@ -119,7 +119,7 @@ export default function EditDeleteButtons({
       } else {
         setError(data.error || '수정 도중 오류가 발생했습니다.');
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error(err);
       setError('네트워크 오류가 발생했습니다.');
     } finally {

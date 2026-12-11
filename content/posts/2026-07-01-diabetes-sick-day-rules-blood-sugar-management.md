@@ -4,7 +4,7 @@ date: "2026-07-01"
 description: "당뇨병 환자가 감기, 몸살 등 다른 질병으로 아플 때 혈당이 급격히 변하는 이유와 대처법을 소화기내과 전문의가 설명합니다. 아픈 날 혈당 관리(Sick Day Rule)로 저혈당, 고혈당 쇼크를 예방하는 방법을 확인하십시오."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "당뇨병아픈날관리", "SickDayRule", "검단신도시여의사", "아라동여의사내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 평소 잘 관리하던 혈당, 왜 아프기만 하면 흔들릴까요?

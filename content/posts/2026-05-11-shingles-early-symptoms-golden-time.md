@@ -4,7 +4,7 @@ date: "2026-05-11"
 description: "대상포진 초기 증상인 피부 발진과 극심한 신경통, 72시간 골든타임 내 치료의 중요성에 대해 설명합니다. 인천 검단구 검단신도시 내과에서 알려드리는 대상포진 예방과 관리법입니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "대상포진", "대상포진초기증상"]
 author: "더바른성모내과"
-coverImage: "/images/stock/consultation.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 어느 날 갑자기, 옷깃만 스쳐도 소스라치게 아프다면

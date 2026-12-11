@@ -4,7 +4,7 @@ date: "2026-04-13"
 description: "잦은 기침이 지속될 때 단순 감기 후유증을 넘어 폐렴, 천식 등 다른 질환을 의심해야 하는 경우와 정확한 진단 및 관리에 대한 정보를 제공합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "기침", "만성기침", "폐렴", "천식", "검단신도시여의사", "아라동여의사내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 왜 이렇게 기침이 오래 갈까요?

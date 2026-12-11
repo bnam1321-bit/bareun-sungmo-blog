@@ -60,7 +60,7 @@ export function getPostBySlug(slug: string): Post | null {
             tags: data.tags,
             ...data,
         } as Post;
-    } catch (_err) {
+    } catch {
         return null;
     }
 }

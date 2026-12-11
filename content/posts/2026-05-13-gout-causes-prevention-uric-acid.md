@@ -4,7 +4,7 @@ date: "2026-05-13"
 description: "어느 날 갑자기 찾아온 극심한 발가락 통증, 통풍의 원인인 요산 수치 관리와 예방법에 대해 인천 검단구 검단신도시 더바른성모내과 소화기내과 전문의가 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "통풍", "요산수치"]
 author: "더바른성모내과"
-coverImage: "/images/stock/wellness.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 왜 이렇게 기침이 오래 갈까요?

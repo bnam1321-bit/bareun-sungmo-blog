@@ -22,6 +22,7 @@ export default function Header() {
                 {/* Navigation */}
                 <nav className="main-nav">
                     <Link href="/blog" className="nav-link">건강정보</Link>
+                    <Link href="/services" className="nav-link">진료안내</Link>
                     <a href="https://map.naver.com/p/search/더바른성모내과의원" target="_blank" rel="noopener noreferrer" className="nav-link">오시는 길</a>
                 </nav>
             </div>

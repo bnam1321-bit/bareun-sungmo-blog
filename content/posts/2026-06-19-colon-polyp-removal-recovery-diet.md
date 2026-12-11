@@ -4,7 +4,7 @@ date: "2026-06-19"
 description: "대장 용종 제거 후 회복을 돕는 단계별 식단 관리법과 주의사항에 대해 소화기 내과 전문의가 직접 설명합니다. 커피, 음주 등 자주 묻는 질문에 대한 답변도 확인하십시오."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "대장용종제거후식사", "대장내시경식단"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## "원장님, 이제 죽 말고 밥 먹어도 되나요?"

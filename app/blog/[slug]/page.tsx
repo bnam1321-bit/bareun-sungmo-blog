@@ -77,7 +77,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             locale: 'ko_KR',
             images: [
                 {
-                    url: post.coverImage || '/images/og-default.jpg',
+                    url: (post.coverImage && !post.coverImage.startsWith('/images/stock/'))
+                        ? post.coverImage
+                        : '/images/clinic-interior.jpg',
                     width: 1200,
                     height: 630,
                     alt: post.title,

@@ -4,7 +4,7 @@ date: "2026-04-29"
 description: "인천 검단구 검단신도시 아라동에서 대장용종의 중요성과 대장내시경 검사 주기에 대한 소화기내과 전문의의 객관적인 정보를 제공합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "대장용종", "대장내시경", "검단신도시여의사", "아라동여의사내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/wellness.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 대장용종, 침묵의 위험을 간과해서는 안 됩니다

@@ -4,7 +4,7 @@ date: "2026-07-03"
 description: "고혈압 전 단계 진단 후 약 복용이 고민되시나요? 소화기내과 전문의가 혈압 약 없이 정상 혈압으로 되돌리기 위한 식단, 운동 등 구체적인 생활 습관 관리법을 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "고혈압전단계", "혈압관리"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 건강검진 후 '혈압이 조금 높다'는 말을 들으셨나요?

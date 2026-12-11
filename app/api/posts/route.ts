@@ -86,8 +86,9 @@ ${content}
     // 로컬 파일 쓰기
     try {
       fs.writeFileSync(fullPath, fileContent, 'utf-8');
-    } catch (fsError: any) {
-      console.warn('Local filesystem write failed (expected on Vercel):', fsError.message);
+    } catch (fsError: unknown) {
+      const msg = fsError instanceof Error ? fsError.message : String(fsError);
+      console.warn('Local filesystem write failed (expected on Vercel):', msg);
       if (!process.env.GITHUB_TOKEN) {
         throw fsError;
       }
@@ -103,7 +104,7 @@ ${content}
       const url = `https://api.github.com/repos/${owner}/${repo}/contents/content/posts/${decodedSlug}.md`;
       const base64Content = Buffer.from(fileContent, 'utf-8').toString('base64');
       
-      const uploadBody: any = {
+      const uploadBody: { message: string; content: string; branch: string; sha?: string } = {
         message: `chore: edit post ${decodedSlug}`,
         content: base64Content,
         branch: 'main'
@@ -134,9 +135,10 @@ ${content}
     }
 
     return NextResponse.json({ success: true });
-  } catch (error: any) {
+  } catch (error: unknown) {
+    const details = error instanceof Error ? error.message : String(error);
     console.error('Error saving post:', error);
-    return NextResponse.json({ error: '포스트 저장 중 오류가 발생했습니다.', details: error.message }, { status: 500 });
+    return NextResponse.json({ error: '포스트 저장 중 오류가 발생했습니다.', details }, { status: 500 });
   }
 }
 
@@ -164,8 +166,9 @@ export async function DELETE(request: Request) {
       if (fs.existsSync(fullPath)) {
         fs.unlinkSync(fullPath);
       }
-    } catch (fsError: any) {
-      console.warn('Local filesystem delete failed (expected on Vercel):', fsError.message);
+    } catch (fsError: unknown) {
+      const msg = fsError instanceof Error ? fsError.message : String(fsError);
+      console.warn('Local filesystem delete failed (expected on Vercel):', msg);
       if (!process.env.GITHUB_TOKEN) {
         throw fsError;
       }
@@ -207,8 +210,9 @@ export async function DELETE(request: Request) {
     }
 
     return NextResponse.json({ success: true });
-  } catch (error: any) {
+  } catch (error: unknown) {
+    const details = error instanceof Error ? error.message : String(error);
     console.error('Error deleting post:', error);
-    return NextResponse.json({ error: '포스트 삭제 중 오류가 발생했습니다.', details: error.message }, { status: 500 });
+    return NextResponse.json({ error: '포스트 삭제 중 오류가 발생했습니다.', details }, { status: 500 });
   }
 }

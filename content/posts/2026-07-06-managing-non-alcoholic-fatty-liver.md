@@ -4,7 +4,7 @@ date: "2026-07-06"
 description: "건강검진에서 지방간 소견을 받으셨나요? 소화기내과 전문의가 술을 마시지 않아도 생기는 비알코올성 지방간의 원인과 정확한 진단, 올바른 생활 습관 관리법에 대해 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "지방간", "비알코올성지방간", "인천검단구내과", "건강검진"]
 author: "더바른성모내과"
-coverImage: "/images/stock/consultation.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 건강검진 결과지에 찍힌 '지방간', 덜컥 겁부터 나시죠?

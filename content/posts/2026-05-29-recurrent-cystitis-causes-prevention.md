@@ -4,7 +4,7 @@ date: "2026-05-29"
 description: "소변 시 통증, 빈뇨, 잔뇨감 등 방광염 증상으로 불편을 겪는 분들을 위해 재발 원인과 올바른 치료, 생활 속 예방법을 소화기 내과 전문의가 자세히 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "방광염", "여성질환", "검단신도시여의사", "아라동여의사내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/consultation.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 화장실 가는 것이 두려워지기 시작했다면

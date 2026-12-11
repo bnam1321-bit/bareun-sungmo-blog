@@ -4,7 +4,7 @@ date: "2026-06-26"
 description: "건강검진 위내시경 후 위축성 위염 진단을 받으셨나요? 소화기내과 전문의가 위암 예방을 위해 꼭 알아야 할 위축성 위염의 정확한 정보와 관리법을 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "검단신도시 아라동 내과", "위축성위염", "위내시경", "더바른성모내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 속이 더부룩하고 소화가 안 되는 느낌, 혹시 당연하게 여기셨나요?

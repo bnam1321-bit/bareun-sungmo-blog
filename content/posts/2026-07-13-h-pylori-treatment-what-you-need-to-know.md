@@ -4,7 +4,7 @@ date: "2026-07-13"
 description: "소화기내과 전문의가 헬리코박터 파일로리균 제균 치료의 필요성, 과정, 부작용, 주의사항 등 환자들이 가장 궁금해하는 질문에 대해 자세히 설명합니다."
 tags: ["검단신도시내과", "아라동내과", "헬리코박터균", "위내시경", "제균치료", "검단신도시여의사", "아라동여의사내과"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## "증상도 없는데, 꼭 치료해야 하나요?"

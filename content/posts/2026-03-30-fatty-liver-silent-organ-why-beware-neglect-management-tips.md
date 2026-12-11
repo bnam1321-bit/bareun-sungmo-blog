@@ -4,7 +4,7 @@ date: "2026-03-30"
 description: "인천 검단구 소화기 내과 전문의가 알려드리는 지방간의 원인과 증상, 그리고 올바른 관리 및 예방 방법에 대한 객관적인 정보입니다."
 tags: ["지방간", "간건강", "소화기내과", "건강검진", "초음파검사"]
 author: "더바른성모내과"
-coverImage: "/images/stock/equipment.jpg"
+coverImage: "/images/clinic-interior.jpg"
 ---
 
 ## 건강검진 결과에서 '지방간'이라는 단어를 보셨나요?
